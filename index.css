@@ -1,0 +1,33 @@
+body{
+    text-align: center;
+    margin-top: 10%;
+    background-color: gray;
+}
+
+#display{
+    width: 20%;
+    padding: 0.5%;
+    border-color: black;
+    border-width: 0.2%;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 10% 10% 10%;
+    grid-template-rows: 50% 50% 50% 50% 50% 50%;
+    row-gap: 0%;
+    margin-left:  41%;
+    margin-bottom: 6%;
+}
+
+
+button{
+    padding: 1%;
+}
+
+#btn{
+    background-color: darkgray;
+}
+
+
+
